@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Intermediate generated report HTML (PDF outputs live in project root)
+report/report.html
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/

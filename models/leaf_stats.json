@@ -1,0 +1,677 @@
+{
+  "6": {
+    "sample_count": 12,
+    "mean_price": 62691.08,
+    "median_price": 57996.5,
+    "min_price": 34900.0,
+    "max_price": 87000.0,
+    "p25_price": 54375.0,
+    "p75_price": 77125.0
+  },
+  "8": {
+    "sample_count": 9,
+    "mean_price": 79816.67,
+    "median_price": 83000.0,
+    "min_price": 60000.0,
+    "max_price": 96500.0,
+    "p25_price": 72500.0,
+    "p75_price": 90350.0
+  },
+  "9": {
+    "sample_count": 8,
+    "mean_price": 91518.75,
+    "median_price": 91450.0,
+    "min_price": 82000.0,
+    "max_price": 106250.0,
+    "p25_price": 86125.0,
+    "p75_price": 94625.0
+  },
+  "12": {
+    "sample_count": 10,
+    "mean_price": 79450.0,
+    "median_price": 80500.0,
+    "min_price": 52000.0,
+    "max_price": 91000.0,
+    "p25_price": 79250.0,
+    "p75_price": 85250.0
+  },
+  "13": {
+    "sample_count": 9,
+    "mean_price": 97544.44,
+    "median_price": 89500.0,
+    "min_price": 83000.0,
+    "max_price": 133000.0,
+    "p25_price": 87000.0,
+    "p75_price": 106000.0
+  },
+  "16": {
+    "sample_count": 8,
+    "mean_price": 98125.0,
+    "median_price": 99150.0,
+    "min_price": 82000.0,
+    "max_price": 110000.0,
+    "p25_price": 92250.0,
+    "p75_price": 103825.0
+  },
+  "17": {
+    "sample_count": 14,
+    "mean_price": 108142.86,
+    "median_price": 109500.0,
+    "min_price": 85000.0,
+    "max_price": 120500.0,
+    "p25_price": 106750.0,
+    "p75_price": 115250.0
+  },
+  "18": {
+    "sample_count": 9,
+    "mean_price": 125458.0,
+    "median_price": 125000.0,
+    "min_price": 108000.0,
+    "max_price": 139000.0,
+    "p25_price": 118964.0,
+    "p75_price": 133000.0
+  },
+  "22": {
+    "sample_count": 8,
+    "mean_price": 122262.5,
+    "median_price": 124800.0,
+    "min_price": 93500.0,
+    "max_price": 143000.0,
+    "p25_price": 118000.0,
+    "p75_price": 129750.0
+  },
+  "24": {
+    "sample_count": 10,
+    "mean_price": 138236.0,
+    "median_price": 136480.0,
+    "min_price": 124000.0,
+    "max_price": 151000.0,
+    "p25_price": 134925.0,
+    "p75_price": 143625.0
+  },
+  "25": {
+    "sample_count": 16,
+    "mean_price": 145043.75,
+    "median_price": 144500.0,
+    "min_price": 131500.0,
+    "max_price": 156000.0,
+    "p25_price": 140750.0,
+    "p75_price": 148325.0
+  },
+  "27": {
+    "sample_count": 11,
+    "mean_price": 155353.09,
+    "median_price": 156932.0,
+    "min_price": 140000.0,
+    "max_price": 170000.0,
+    "p25_price": 148100.0,
+    "p75_price": 162950.0
+  },
+  "28": {
+    "sample_count": 8,
+    "mean_price": 174329.12,
+    "median_price": 170200.0,
+    "min_price": 160000.0,
+    "max_price": 198500.0,
+    "p25_price": 166750.0,
+    "p75_price": 177799.75
+  },
+  "32": {
+    "sample_count": 11,
+    "mean_price": 84772.73,
+    "median_price": 89500.0,
+    "min_price": 58500.0,
+    "max_price": 100000.0,
+    "p25_price": 78500.0,
+    "p75_price": 95750.0
+  },
+  "33": {
+    "sample_count": 10,
+    "mean_price": 106240.0,
+    "median_price": 105000.0,
+    "min_price": 76500.0,
+    "max_price": 135000.0,
+    "p25_price": 95475.0,
+    "p75_price": 120500.0
+  },
+  "35": {
+    "sample_count": 10,
+    "mean_price": 97150.0,
+    "median_price": 99000.0,
+    "min_price": 79000.0,
+    "max_price": 115000.0,
+    "p25_price": 85750.0,
+    "p75_price": 108125.0
+  },
+  "36": {
+    "sample_count": 55,
+    "mean_price": 115888.18,
+    "median_price": 115000.0,
+    "min_price": 75000.0,
+    "max_price": 147000.0,
+    "p25_price": 108750.0,
+    "p75_price": 125250.0
+  },
+  "39": {
+    "sample_count": 60,
+    "mean_price": 126830.83,
+    "median_price": 127750.0,
+    "min_price": 88000.0,
+    "max_price": 159500.0,
+    "p25_price": 120000.0,
+    "p75_price": 135125.0
+  },
+  "40": {
+    "sample_count": 12,
+    "mean_price": 107627.75,
+    "median_price": 115750.0,
+    "min_price": 62383.0,
+    "max_price": 128500.0,
+    "p25_price": 97187.5,
+    "p75_price": 119225.0
+  },
+  "41": {
+    "sample_count": 14,
+    "mean_price": 147510.71,
+    "median_price": 143250.0,
+    "min_price": 111250.0,
+    "max_price": 180000.0,
+    "p25_price": 134375.0,
+    "p75_price": 160500.0
+  },
+  "45": {
+    "sample_count": 12,
+    "mean_price": 140275.0,
+    "median_price": 145400.0,
+    "min_price": 84500.0,
+    "max_price": 160000.0,
+    "p25_price": 138500.0,
+    "p75_price": 148625.0
+  },
+  "46": {
+    "sample_count": 14,
+    "mean_price": 155514.29,
+    "median_price": 155000.0,
+    "min_price": 140000.0,
+    "max_price": 176000.0,
+    "p25_price": 149000.0,
+    "p75_price": 158750.0
+  },
+  "50": {
+    "sample_count": 9,
+    "mean_price": 150843.11,
+    "median_price": 148500.0,
+    "min_price": 127000.0,
+    "max_price": 167240.0,
+    "p25_price": 146000.0,
+    "p75_price": 159895.0
+  },
+  "51": {
+    "sample_count": 11,
+    "mean_price": 168239.73,
+    "median_price": 165400.0,
+    "min_price": 153337.0,
+    "max_price": 183900.0,
+    "p25_price": 163000.0,
+    "p75_price": 176250.0
+  },
+  "53": {
+    "sample_count": 29,
+    "mean_price": 170968.1,
+    "median_price": 173000.0,
+    "min_price": 143000.0,
+    "max_price": 189000.0,
+    "p25_price": 165000.0,
+    "p75_price": 177500.0
+  },
+  "54": {
+    "sample_count": 19,
+    "mean_price": 183236.84,
+    "median_price": 183200.0,
+    "min_price": 171500.0,
+    "max_price": 200500.0,
+    "p25_price": 179400.0,
+    "p75_price": 186000.0
+  },
+  "56": {
+    "sample_count": 9,
+    "mean_price": 188088.89,
+    "median_price": 190000.0,
+    "min_price": 172500.0,
+    "max_price": 199900.0,
+    "p25_price": 185000.0,
+    "p75_price": 194000.0
+  },
+  "57": {
+    "sample_count": 11,
+    "mean_price": 202250.0,
+    "median_price": 205950.0,
+    "min_price": 183000.0,
+    "max_price": 216000.0,
+    "p25_price": 196700.0,
+    "p75_price": 210150.0
+  },
+  "61": {
+    "sample_count": 8,
+    "mean_price": 104410.0,
+    "median_price": 107990.0,
+    "min_price": 79900.0,
+    "max_price": 117000.0,
+    "p25_price": 101500.0,
+    "p75_price": 110050.0
+  },
+  "62": {
+    "sample_count": 8,
+    "mean_price": 118600.5,
+    "median_price": 115752.0,
+    "min_price": 105000.0,
+    "max_price": 135900.0,
+    "p25_price": 111600.0,
+    "p75_price": 128000.0
+  },
+  "63": {
+    "sample_count": 15,
+    "mean_price": 133007.27,
+    "median_price": 129000.0,
+    "min_price": 115000.0,
+    "max_price": 159434.0,
+    "p25_price": 126587.5,
+    "p75_price": 138250.0
+  },
+  "65": {
+    "sample_count": 10,
+    "mean_price": 111545.9,
+    "median_price": 105950.0,
+    "min_price": 85000.0,
+    "max_price": 166000.0,
+    "p25_price": 93275.0,
+    "p75_price": 125489.75
+  },
+  "68": {
+    "sample_count": 31,
+    "mean_price": 130764.52,
+    "median_price": 132000.0,
+    "min_price": 87000.0,
+    "max_price": 160000.0,
+    "p25_price": 119250.0,
+    "p75_price": 140500.0
+  },
+  "69": {
+    "sample_count": 98,
+    "mean_price": 146669.13,
+    "median_price": 145250.0,
+    "min_price": 109000.0,
+    "max_price": 189950.0,
+    "p25_price": 139000.0,
+    "p75_price": 156000.0
+  },
+  "71": {
+    "sample_count": 9,
+    "mean_price": 147765.22,
+    "median_price": 140000.0,
+    "min_price": 135000.0,
+    "max_price": 177000.0,
+    "p25_price": 138887.0,
+    "p75_price": 157000.0
+  },
+  "72": {
+    "sample_count": 18,
+    "mean_price": 167161.11,
+    "median_price": 169500.0,
+    "min_price": 130500.0,
+    "max_price": 188700.0,
+    "p25_price": 161187.5,
+    "p75_price": 176875.0
+  },
+  "79": {
+    "sample_count": 8,
+    "mean_price": 124937.5,
+    "median_price": 132500.0,
+    "min_price": 60000.0,
+    "max_price": 153500.0,
+    "p25_price": 116500.0,
+    "p75_price": 141750.0
+  },
+  "80": {
+    "sample_count": 9,
+    "mean_price": 158822.22,
+    "median_price": 161500.0,
+    "min_price": 121500.0,
+    "max_price": 176500.0,
+    "p25_price": 155000.0,
+    "p75_price": 171000.0
+  },
+  "82": {
+    "sample_count": 67,
+    "mean_price": 167044.03,
+    "median_price": 167900.0,
+    "min_price": 82500.0,
+    "max_price": 220000.0,
+    "p25_price": 154000.0,
+    "p75_price": 180000.0
+  },
+  "83": {
+    "sample_count": 20,
+    "mean_price": 190922.0,
+    "median_price": 188750.0,
+    "min_price": 149900.0,
+    "max_price": 235000.0,
+    "p25_price": 174500.0,
+    "p75_price": 209375.0
+  },
+  "85": {
+    "sample_count": 12,
+    "mean_price": 217103.33,
+    "median_price": 205500.0,
+    "min_price": 180000.0,
+    "max_price": 289000.0,
+    "p25_price": 188750.0,
+    "p75_price": 238125.0
+  },
+  "86": {
+    "sample_count": 8,
+    "mean_price": 179887.5,
+    "median_price": 187850.0,
+    "min_price": 117500.0,
+    "max_price": 225000.0,
+    "p25_price": 165350.0,
+    "p75_price": 195875.0
+  },
+  "88": {
+    "sample_count": 10,
+    "mean_price": 157690.5,
+    "median_price": 150450.0,
+    "min_price": 133900.0,
+    "max_price": 206300.0,
+    "p25_price": 145225.0,
+    "p75_price": 160000.0
+  },
+  "90": {
+    "sample_count": 8,
+    "mean_price": 111362.5,
+    "median_price": 114750.0,
+    "min_price": 87000.0,
+    "max_price": 137000.0,
+    "p25_price": 93750.0,
+    "p75_price": 124350.0
+  },
+  "91": {
+    "sample_count": 12,
+    "mean_price": 133591.67,
+    "median_price": 138000.0,
+    "min_price": 118000.0,
+    "max_price": 145000.0,
+    "p25_price": 124375.0,
+    "p75_price": 142700.0
+  },
+  "92": {
+    "sample_count": 15,
+    "mean_price": 224993.33,
+    "median_price": 210000.0,
+    "min_price": 137900.0,
+    "max_price": 375000.0,
+    "p25_price": 190000.0,
+    "p75_price": 253000.0
+  },
+  "95": {
+    "sample_count": 14,
+    "mean_price": 152282.14,
+    "median_price": 144750.0,
+    "min_price": 127000.0,
+    "max_price": 225000.0,
+    "p25_price": 131500.0,
+    "p75_price": 163625.0
+  },
+  "98": {
+    "sample_count": 8,
+    "mean_price": 172613.12,
+    "median_price": 174742.5,
+    "min_price": 143000.0,
+    "max_price": 194700.0,
+    "p25_price": 168740.0,
+    "p75_price": 179055.0
+  },
+  "100": {
+    "sample_count": 17,
+    "mean_price": 192762.65,
+    "median_price": 189000.0,
+    "min_price": 175500.0,
+    "max_price": 218000.0,
+    "p25_price": 185000.0,
+    "p75_price": 202500.0
+  },
+  "101": {
+    "sample_count": 9,
+    "mean_price": 214206.78,
+    "median_price": 208900.0,
+    "min_price": 182000.0,
+    "max_price": 250580.0,
+    "p25_price": 203000.0,
+    "p75_price": 227680.0
+  },
+  "104": {
+    "sample_count": 70,
+    "mean_price": 205242.86,
+    "median_price": 204500.0,
+    "min_price": 135000.0,
+    "max_price": 244000.0,
+    "p25_price": 191375.0,
+    "p75_price": 220750.0
+  },
+  "105": {
+    "sample_count": 33,
+    "mean_price": 228640.39,
+    "median_price": 226000.0,
+    "min_price": 174000.0,
+    "max_price": 284000.0,
+    "p25_price": 213250.0,
+    "p75_price": 237000.0
+  },
+  "107": {
+    "sample_count": 8,
+    "mean_price": 231375.0,
+    "median_price": 223000.0,
+    "min_price": 214000.0,
+    "max_price": 260000.0,
+    "p25_price": 215000.0,
+    "p75_price": 246250.0
+  },
+  "108": {
+    "sample_count": 10,
+    "mean_price": 250719.5,
+    "median_price": 252000.0,
+    "min_price": 223500.0,
+    "max_price": 280000.0,
+    "p25_price": 232375.0,
+    "p75_price": 270418.75
+  },
+  "111": {
+    "sample_count": 10,
+    "mean_price": 227996.4,
+    "median_price": 225500.0,
+    "min_price": 190000.0,
+    "max_price": 294000.0,
+    "p25_price": 204209.25,
+    "p75_price": 239949.75
+  },
+  "112": {
+    "sample_count": 10,
+    "mean_price": 256476.6,
+    "median_price": 259950.0,
+    "min_price": 223000.0,
+    "max_price": 302000.0,
+    "p25_price": 239764.5,
+    "p75_price": 269495.0
+  },
+  "114": {
+    "sample_count": 8,
+    "mean_price": 277656.25,
+    "median_price": 269500.0,
+    "min_price": 250000.0,
+    "max_price": 315750.0,
+    "p25_price": 266125.0,
+    "p75_price": 291250.0
+  },
+  "115": {
+    "sample_count": 8,
+    "mean_price": 317246.25,
+    "median_price": 324000.0,
+    "min_price": 250000.0,
+    "max_price": 383970.0,
+    "p25_price": 305000.0,
+    "p75_price": 336500.0
+  },
+  "120": {
+    "sample_count": 13,
+    "mean_price": 211996.62,
+    "median_price": 213500.0,
+    "min_price": 178000.0,
+    "max_price": 245500.0,
+    "p25_price": 197000.0,
+    "p75_price": 227000.0
+  },
+  "121": {
+    "sample_count": 8,
+    "mean_price": 185562.5,
+    "median_price": 178750.0,
+    "min_price": 161000.0,
+    "max_price": 230000.0,
+    "p25_price": 167000.0,
+    "p75_price": 195500.0
+  },
+  "126": {
+    "sample_count": 8,
+    "mean_price": 207812.5,
+    "median_price": 226000.0,
+    "min_price": 122000.0,
+    "max_price": 265900.0,
+    "p25_price": 187500.0,
+    "p75_price": 233650.0
+  },
+  "127": {
+    "sample_count": 8,
+    "mean_price": 244393.75,
+    "median_price": 242000.0,
+    "min_price": 232000.0,
+    "max_price": 275000.0,
+    "p25_price": 235525.0,
+    "p75_price": 246437.5
+  },
+  "129": {
+    "sample_count": 15,
+    "mean_price": 242841.53,
+    "median_price": 233230.0,
+    "min_price": 202900.0,
+    "max_price": 295493.0,
+    "p25_price": 229250.0,
+    "p75_price": 255000.0
+  },
+  "130": {
+    "sample_count": 9,
+    "mean_price": 275227.56,
+    "median_price": 269500.0,
+    "min_price": 248000.0,
+    "max_price": 315000.0,
+    "p25_price": 263435.0,
+    "p75_price": 287000.0
+  },
+  "131": {
+    "sample_count": 11,
+    "mean_price": 279090.91,
+    "median_price": 275500.0,
+    "min_price": 209500.0,
+    "max_price": 325300.0,
+    "p25_price": 255900.0,
+    "p75_price": 313500.0
+  },
+  "134": {
+    "sample_count": 15,
+    "mean_price": 263470.73,
+    "median_price": 270000.0,
+    "min_price": 220000.0,
+    "max_price": 286000.0,
+    "p25_price": 256250.0,
+    "p75_price": 277750.0
+  },
+  "135": {
+    "sample_count": 10,
+    "mean_price": 317930.0,
+    "median_price": 318500.0,
+    "min_price": 274900.0,
+    "max_price": 374000.0,
+    "p25_price": 308375.0,
+    "p75_price": 327925.0
+  },
+  "136": {
+    "sample_count": 12,
+    "mean_price": 339447.33,
+    "median_price": 336250.0,
+    "min_price": 282922.0,
+    "max_price": 392500.0,
+    "p25_price": 316000.0,
+    "p75_price": 368571.0
+  },
+  "138": {
+    "sample_count": 12,
+    "mean_price": 291814.75,
+    "median_price": 300650.0,
+    "min_price": 235000.0,
+    "max_price": 340000.0,
+    "p25_price": 266000.0,
+    "p75_price": 308857.75
+  },
+  "142": {
+    "sample_count": 9,
+    "mean_price": 347769.56,
+    "median_price": 348000.0,
+    "min_price": 305000.0,
+    "max_price": 395000.0,
+    "p25_price": 325000.0,
+    "p75_price": 377426.0
+  },
+  "143": {
+    "sample_count": 9,
+    "mean_price": 322796.44,
+    "median_price": 326000.0,
+    "min_price": 253293.0,
+    "max_price": 372500.0,
+    "p25_price": 290000.0,
+    "p75_price": 354000.0
+  },
+  "144": {
+    "sample_count": 12,
+    "mean_price": 375468.83,
+    "median_price": 394524.5,
+    "min_price": 305900.0,
+    "max_price": 440000.0,
+    "p25_price": 323968.0,
+    "p75_price": 402215.25
+  },
+  "145": {
+    "sample_count": 9,
+    "mean_price": 417611.67,
+    "median_price": 415298.0,
+    "min_price": 350000.0,
+    "max_price": 501837.0,
+    "p25_price": 385000.0,
+    "p75_price": 424870.0
+  },
+  "147": {
+    "sample_count": 9,
+    "mean_price": 451840.11,
+    "median_price": 437154.0,
+    "min_price": 345000.0,
+    "max_price": 611657.0,
+    "p25_price": 386250.0,
+    "p75_price": 475000.0
+  },
+  "148": {
+    "sample_count": 8,
+    "mean_price": 589689.25,
+    "median_price": 569757.0,
+    "min_price": 430000.0,
+    "max_price": 755000.0,
+    "p25_price": 524750.0,
+    "p75_price": 655000.0
+  }
+}

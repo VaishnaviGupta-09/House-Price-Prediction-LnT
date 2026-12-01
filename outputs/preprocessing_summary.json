@@ -1,0 +1,26 @@
+{
+  "initial_rows": 1460,
+  "final_rows": 1458,
+  "initial_columns": 81,
+  "final_columns": 80,
+  "dropped_columns": [
+    "Id"
+  ],
+  "duplicates_removed": 0,
+  "outliers_removed": 2,
+  "outlier_rule": "GrLivArea > 4000 and SalePrice < 300000 (Ames partial-sale anomalies)",
+  "initial_missing_cells": 7829,
+  "final_missing_cells": 0,
+  "engineered_features": [
+    "TotalSF",
+    "HouseAge",
+    "RemodAge",
+    "TotalBath",
+    "HasGarage",
+    "HasBasement"
+  ],
+  "numeric_feature_count": 41,
+  "ordinal_feature_count": 15,
+  "nominal_feature_count": 29,
+  "encoded_feature_count": 263
+}

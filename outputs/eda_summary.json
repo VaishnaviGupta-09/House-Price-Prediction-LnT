@@ -1,0 +1,168 @@
+{
+  "rows_analyzed": 1458,
+  "figures": [
+    "outputs/figures/01_price_distribution.png",
+    "outputs/figures/02_feature_histograms.png",
+    "outputs/figures/03_scatter_relationships.png",
+    "outputs/figures/04_location_and_bedrooms.png",
+    "outputs/figures/05_correlation_heatmap.png"
+  ],
+  "top_correlations_with_sale_price": [
+    {
+      "feature": "TotalSF",
+      "pearson_r": 0.829
+    },
+    {
+      "feature": "OverallQual",
+      "pearson_r": 0.7958
+    },
+    {
+      "feature": "GrLivArea",
+      "pearson_r": 0.735
+    },
+    {
+      "feature": "TotalBsmtSF",
+      "pearson_r": 0.6512
+    },
+    {
+      "feature": "GarageCars",
+      "pearson_r": 0.641
+    },
+    {
+      "feature": "TotalBath",
+      "pearson_r": 0.6359
+    },
+    {
+      "feature": "1stFlrSF",
+      "pearson_r": 0.6315
+    },
+    {
+      "feature": "GarageArea",
+      "pearson_r": 0.6292
+    },
+    {
+      "feature": "FullBath",
+      "pearson_r": 0.5622
+    },
+    {
+      "feature": "TotRmsAbvGrd",
+      "pearson_r": 0.5378
+    },
+    {
+      "feature": "YearBuilt",
+      "pearson_r": 0.5236
+    },
+    {
+      "feature": "YearRemodAdd",
+      "pearson_r": 0.5077
+    }
+  ],
+  "top_5_neighborhoods": [
+    {
+      "neighborhood": "NridgHt",
+      "count": 77,
+      "median_price": 315000.0,
+      "mean_price": 316270.62
+    },
+    {
+      "neighborhood": "NoRidge",
+      "count": 41,
+      "median_price": 301500.0,
+      "mean_price": 335295.32
+    },
+    {
+      "neighborhood": "StoneBr",
+      "count": 25,
+      "median_price": 278000.0,
+      "mean_price": 310499.0
+    },
+    {
+      "neighborhood": "Timber",
+      "count": 38,
+      "median_price": 228475.0,
+      "mean_price": 242247.45
+    },
+    {
+      "neighborhood": "Somerst",
+      "count": 86,
+      "median_price": 225500.0,
+      "mean_price": 225379.84
+    }
+  ],
+  "bottom_5_neighborhoods": [
+    {
+      "neighborhood": "Edwards",
+      "count": 98,
+      "median_price": 119500.0,
+      "mean_price": 127318.57
+    },
+    {
+      "neighborhood": "OldTown",
+      "count": 113,
+      "median_price": 119000.0,
+      "mean_price": 128225.3
+    },
+    {
+      "neighborhood": "BrDale",
+      "count": 16,
+      "median_price": 106000.0,
+      "mean_price": 104493.75
+    },
+    {
+      "neighborhood": "IDOTRR",
+      "count": 37,
+      "median_price": 103000.0,
+      "mean_price": 100123.78
+    },
+    {
+      "neighborhood": "MeadowV",
+      "count": 17,
+      "median_price": 88000.0,
+      "mean_price": 98576.47
+    }
+  ],
+  "key_feature_stats": {
+    "SalePrice": {
+      "mean": 180932.92,
+      "median": 163000.0,
+      "min": 34900.0,
+      "max": 755000.0
+    },
+    "GrLivArea": {
+      "mean": 1510.47,
+      "median": 1461.5,
+      "min": 334.0,
+      "max": 4476.0
+    },
+    "TotalSF": {
+      "mean": 2563.0,
+      "median": 2476.5,
+      "min": 334.0,
+      "max": 6872.0
+    },
+    "TotalBsmtSF": {
+      "mean": 1052.54,
+      "median": 991.0,
+      "min": 0.0,
+      "max": 3206.0
+    },
+    "BedroomAbvGr": {
+      "mean": 2.87,
+      "median": 3.0,
+      "min": 0.0,
+      "max": 8.0
+    },
+    "OverallQual": {
+      "mean": 6.09,
+      "median": 6.0,
+      "min": 1.0,
+      "max": 10.0
+    },
+    "YearBuilt": {
+      "mean": 1971.22,
+      "median": 1972.5,
+      "min": 1872.0,
+      "max": 2010.0
+    }
+  }
+}

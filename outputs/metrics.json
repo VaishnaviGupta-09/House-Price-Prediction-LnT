@@ -1,0 +1,123 @@
+{
+  "split": {
+    "train_rows": 1166,
+    "test_rows": 292,
+    "test_size_ratio": 0.2,
+    "random_state": 42
+  },
+  "baseline_decision_tree": {
+    "train": {
+      "r2": 1.0,
+      "mse": 0.0,
+      "rmse": 0.0,
+      "mae": 0.0,
+      "mape_pct": 0.0
+    },
+    "test": {
+      "r2": 0.8234,
+      "mse": 975652546.23,
+      "rmse": 31235.44,
+      "mae": 22610.14,
+      "mape_pct": 14.04
+    },
+    "cv_5fold_r2_mean": 0.7764,
+    "cv_5fold_r2_std": 0.051,
+    "tree_depth": 22,
+    "leaf_count": 1104
+  },
+  "tuned_decision_tree": {
+    "train": {
+      "r2": 0.9143,
+      "mse": 558388400.66,
+      "rmse": 23630.24,
+      "mae": 15928.5,
+      "mape_pct": 9.26
+    },
+    "test": {
+      "r2": 0.8283,
+      "mse": 948568603.8,
+      "rmse": 30798.84,
+      "mae": 21054.09,
+      "mape_pct": 12.99
+    },
+    "cv_5fold_r2_mean": 0.8018,
+    "cv_5fold_r2_std": 0.0285,
+    "best_cv_score": 0.8018,
+    "best_params": {
+      "ccp_alpha": 0.0,
+      "max_depth": 8,
+      "min_samples_leaf": 8,
+      "min_samples_split": 5
+    },
+    "tree_depth": 8,
+    "leaf_count": 75
+  },
+  "top_feature_importances": [
+    {
+      "feature": "OverallQual",
+      "importance": 0.5003
+    },
+    {
+      "feature": "TotalSF",
+      "importance": 0.3672
+    },
+    {
+      "feature": "KitchenQual",
+      "importance": 0.0287
+    },
+    {
+      "feature": "HouseAge",
+      "importance": 0.0147
+    },
+    {
+      "feature": "BsmtFinSF1",
+      "importance": 0.0127
+    },
+    {
+      "feature": "FullBath",
+      "importance": 0.0116
+    },
+    {
+      "feature": "GarageArea",
+      "importance": 0.0115
+    },
+    {
+      "feature": "LotArea",
+      "importance": 0.0088
+    },
+    {
+      "feature": "GarageCars",
+      "importance": 0.0074
+    },
+    {
+      "feature": "2ndFlrSF",
+      "importance": 0.0059
+    },
+    {
+      "feature": "KitchenAbvGr",
+      "importance": 0.0049
+    },
+    {
+      "feature": "GrLivArea",
+      "importance": 0.0045
+    },
+    {
+      "feature": "GarageYrBlt",
+      "importance": 0.004
+    },
+    {
+      "feature": "TotalBath",
+      "importance": 0.0023
+    },
+    {
+      "feature": "OverallCond",
+      "importance": 0.0021
+    }
+  ],
+  "figures": [
+    "outputs/figures/06_tree_depth_tuning.png",
+    "outputs/figures/07_actual_vs_predicted_and_residuals.png",
+    "outputs/figures/08_feature_importances.png",
+    "outputs/figures/09_decision_tree_structure.png"
+  ]
+}

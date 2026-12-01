@@ -1,0 +1,99 @@
+{
+  "source": "OpenML (dataset: house_prices / Ames Housing)",
+  "csv_path": "data/ames_housing.csv",
+  "rows": 1460,
+  "columns": 81,
+  "duplicate_rows": 0,
+  "numeric_column_count": 38,
+  "categorical_column_count": 43,
+  "columns_with_missing_values": 19,
+  "total_missing_cells": 6965,
+  "top_missing_columns": [
+    {
+      "column": "PoolQC",
+      "missing_count": 1453,
+      "missing_pct": 99.52
+    },
+    {
+      "column": "MiscFeature",
+      "missing_count": 1406,
+      "missing_pct": 96.3
+    },
+    {
+      "column": "Alley",
+      "missing_count": 1369,
+      "missing_pct": 93.77
+    },
+    {
+      "column": "Fence",
+      "missing_count": 1179,
+      "missing_pct": 80.75
+    },
+    {
+      "column": "FireplaceQu",
+      "missing_count": 690,
+      "missing_pct": 47.26
+    },
+    {
+      "column": "LotFrontage",
+      "missing_count": 259,
+      "missing_pct": 17.74
+    },
+    {
+      "column": "GarageCond",
+      "missing_count": 81,
+      "missing_pct": 5.55
+    },
+    {
+      "column": "GarageType",
+      "missing_count": 81,
+      "missing_pct": 5.55
+    },
+    {
+      "column": "GarageYrBlt",
+      "missing_count": 81,
+      "missing_pct": 5.55
+    },
+    {
+      "column": "GarageFinish",
+      "missing_count": 81,
+      "missing_pct": 5.55
+    },
+    {
+      "column": "GarageQual",
+      "missing_count": 81,
+      "missing_pct": 5.55
+    },
+    {
+      "column": "BsmtFinType2",
+      "missing_count": 38,
+      "missing_pct": 2.6
+    },
+    {
+      "column": "BsmtExposure",
+      "missing_count": 38,
+      "missing_pct": 2.6
+    },
+    {
+      "column": "BsmtCond",
+      "missing_count": 37,
+      "missing_pct": 2.53
+    },
+    {
+      "column": "BsmtQual",
+      "missing_count": 37,
+      "missing_pct": 2.53
+    }
+  ],
+  "target_stats": {
+    "count": 1460,
+    "mean": 180921.2,
+    "std": 79442.5,
+    "min": 34900.0,
+    "q25": 129975.0,
+    "median": 163000.0,
+    "q75": 214000.0,
+    "max": 755000.0,
+    "skewness": 1.8829
+  }
+}
